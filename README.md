@@ -22,8 +22,7 @@
 ## Il Mio Setup Musicale 🎸
 - **Basso Elettrico Makeev Foldable Custom 5 corde (Natural Wood) dal 30-08-2026**
 - **Basso elettrico 5 corde Fender Classic Vibe Active 70s Jazz Bass (Ocean Turquoise) dal 08-08-2026**
-- **Chitarra classica Fender FA-25N Alternative Series (Natural Wood)
--  dal 09-04-2026**
+- **Chitarra classica Fender FA-25N Alternative Series (Natural Wood) dal 09-04-2026**
 - **Basso elettrico 5 corde Cort GB35A (Sunburst) dal 11-01-2014**
 
 ## 📚 Il Mio Percorso di Apprendimento
