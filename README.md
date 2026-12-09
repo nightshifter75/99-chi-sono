@@ -1,37 +1,31 @@
-# Ciao a tutti, sono Gianluca! 👋
+# Ciao, sono Gianluca! 👋
 
-## Chi Sono
+## Chi sono
 - 👨 **Gianluca Cherubini a.k.a. *nightshifter75*** 🌃
-- 👶 **Nato il giorno 11-01-1975** 🍼
+- 👶 **Nato l'11-01-1975** 🍼
 - 💾 **Appassionato di computer e videogiochi dal 1985** 🕹️
-- 🎵 **Chitarrista, Bassista e Tiorbista dal 1990** 🎸
+- 🎵 **Suono chitarra, basso e tiorba dal 1990** 🎸
 - 🎲 **Dungeon Master dal 1990** 🐉
 - 🤖 **Prodotti Red Hat 🐧 RHEL ⚙️ AAP 📡 SATELLITE 🚚 OCP dal 1995**
-- 🎬 **Cinefilo e *Drogato* dalle Serie TV** 🎞️
-- ☕ **Alimentato a Caffè** ☕ *(La giornata inizia dopo il primo espresso)*
+- 🎬 **Cinefilo e dipendente dalle serie TV** 🎞️
+- ☕ **Alimentato a caffè** ☕ *(La giornata inizia dopo il primo espresso)*
 
-## Il Mio Setup Informatico 🤖
-- 🖥️ **MacStudio M1 Max in servizio dal 05-05-2026**
-- 🖥️ **MacStudio M5 Max in servizio dal 22-09-2026**
-- 💻 **MacBook Neo in servizio dal 04-11-2026**
-- 💻 **Dell 14 DC14250 con RHEL Workstation in servizio dal 17-06-2026**
-- 🖥️ **Commodore64x PC con RHEL Server in servizio dal 28-10-2025**
-- 🎮 **PS5 Pro in servizio dal 07-11-2024**
-- ⌨️ **Mega65 in servizio dal 10-02-2026**
+## Il mio setup informatico 🤖
+- 🖥️ **[MacStudio M1 Max](https://support.apple.com/it-it/111900) dal 2026-05-05**
+- 🖥️ **[MacStudio M5 Max](https://support.apple.com/it-it/128107) dal 2026-09-22**
+- 💻 **[MacBook Neo](https://support.apple.com/it-it/126322) dal 2026-11-04**
+- 💻 **[Dell 14 DC14250](https://www.dell.com/support/product-details/it-it/product/dell-dc14250-laptop/resources/manuals) con RHEL Workstation operativo dal 2026-06-17**
+- 🖥️ **[Commodore64x PC](https://commodore.net/store/commodore-64x-pc/) con RHEL Server operativo dal 2025-10-28**
+- 🎮 **[PS5 Pro](https://www.playstation.com/it-it/ps5/playstation-5-pro-console/) dal 2024-11-07**
+- ⌨️ **[Mega65](https://mega65.org/) dal 2026-02-10**
 
-## Il Mio Setup Musicale 🎸
-- **Basso Elettrico 5 corde Makeev Foldable Custom (Natural Wood) dal 30-08-2026**
-- **Basso Elettrico 5 corde Squier Classic Vibe Active 70s Jazz Bass (Ocean Turquoise) dal 08-08-2026**
-- **Basso Elettrico 5 corde Squier Affinity Jazz Bass V (Sunburst) dal 26-11-2026**
-- **Basso Elettrico 5 corde Cort GB35A (Sunburst) dal 11-01-2014**
-- **Chitarra classica Fender FA-25N Alternative Series (Natural Wood) dal 09-04-2026**
+## La mia strumentazione musicale 🎸
+- **[Makeev Easy Fold Bass Pro 5 (Natural Wood)](https://makeevguitars.com/catalog/195372251333-easy-fold-bass-pro-5) dal 2026-08-30**
+- **[Squier Limited Edition Classic Vibe™ Active '70S Jazz Bass® (Candy Apple Red)](https://it.fender.com/products/limited-edtion-classic-vibe-active-70s-jazz-bass-candy-apple-red) dal 2026-12-09**
+- **[Squier Classic Vibe Active '70s Jazz Bass 5 Strings Electric Bass (Ocean Turquoise)](https://it.fender.com/products/classic-vibe-active-70s-jazz-bass-v) dal 2026-08-08**
+- **[Squier Affinity Jazz Bass V 5 Strings Electric Bass (Sunburst)](https://it.fender.com/products/affinity-series-jazz-bass-v) dal 2026-11-20**
 
-## 📚 Il Mio Percorso di Apprendimento
-- [ ] 📖 [Red Hat Enterprise Linux] - *In Corso*
-- [ ] 📖 [Ansible Automation Platform] - *In Corso*
-- [ ] 📖 [Basso Elettrico] - *In Corso*
-
-*"Digitale per professione, Musicista per passione, Caffeina per necessità."*
+*"Digitale per scelta, musicista nell'anima, caffeina per necessità."*
 
 ![Chi sono](img/chi-sono.jpg)
 ![Whisky e Scooby-Doo](img/whisky-e-scooby-doo.jpg)
