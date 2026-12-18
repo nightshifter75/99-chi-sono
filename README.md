@@ -6,7 +6,7 @@
 - 💾 **Appassionato di computer e videogiochi dal 1985** 🕹️
 - 🎵 **Suono chitarra, basso e tiorba dal 1990** 🎸
 - 🎲 **Dungeon Master dal 1990** 🐉
-- 🤖 **Prodotti Red Hat 🐧 RHEL ⚙️ AAP 📡 SATELLITE 🚚 OCP dal 1995**
+- 🤖 **Prodotti Red Hat e Oracle 🐧 RHEL/OL ⚙️ AAP/OLAM dal 1995**
 - 🎬 **Cinefilo e dipendente dalle serie TV** 🎞️
 - ☕ **Alimentato a caffè** ☕ *(La giornata inizia dopo il primo espresso)*
 
