@@ -14,8 +14,9 @@
 - 🖥️ **[MacStudio M1 Max](https://support.apple.com/it-it/111900) dal 2026-05-05**
 - 🖥️ **[MacStudio M5 Max](https://support.apple.com/it-it/128107) dal 2026-09-22**
 - 💻 **[MacBook Neo](https://support.apple.com/it-it/126322) dal 2026-11-04**
-- 💻 **[Dell 14 DC14250](https://www.dell.com/support/product-details/it-it/product/dell-dc14250-laptop/resources/manuals) con RHEL Workstation operativo dal 2026-06-17**
-- 🖥️ **[Commodore64x PC](https://commodore.net/store/commodore-64x-pc/) con RHEL Server operativo dal 2025-10-28**
+- 💻 **[Dell 14 DC14250](https://www.dell.com/support/product-details/it-it/product/dell-dc14250-laptop/resources/manuals) con OL 10.3 Workstation operativo dal 2026-12-18**
+- 🖥️ **[Commodore64x PC](https://commodore.net/store/commodore-64x-pc/) con OL 9.9 Minimal Server operativo dal 2026-12-18**
+- 🖥️ **[AMD Ryzen7 su Cooler Master HAF 700](https://www.coolermaster.com/it-it/products/haf-700.html) con OL 9.9 GUI Server operativo dal 2026-12-18**
 - 🎮 **[PS5 Pro](https://www.playstation.com/it-it/ps5/playstation-5-pro-console/) dal 2024-11-07**
 - ⌨️ **[Mega65](https://mega65.org/) dal 2026-02-10**
 
